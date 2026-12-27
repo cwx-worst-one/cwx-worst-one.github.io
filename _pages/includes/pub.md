@@ -13,7 +13,7 @@ For the most up-to-date publication list, please visit my [Google Scholar](https
 
 [**Paper**](https://arxiv.org/abs/2606.03455) [**Demo**](https://wavtts.github.io) [**Code**](https://github.com/cwx-worst-one/WavTTS) [![](https://img.shields.io/github/stars/cwx-worst-one/WavTTS?style=social)](https://github.com/cwx-worst-one/WavTTS)
 
-- An end-to-end zero-shot TTS model that directly generates raw speech waveforms and supports four-step synthesis via distillation.
+- An exploration of an end-to-end zero-shot TTS system that directly models speech in the native raw waveform space.
 
 </div>
 </div>
