@@ -1,10 +1,10 @@
 <span class="anchor" id="publications"></span>
 
-## 📝 Publications
+## 📝 Selected Publications
 
 For the most up-to-date publication list, please visit my [Google Scholar](https://scholar.google.com/citations?user=7YPoSY0AAAAJ&hl=en) profile. (* indicates equal contribution)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/papers/wavtts.png' alt="WavTTS overview image" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/papers/wavtts.png' alt="WavTTS overview image" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [WavTTS: Towards High-Quality Zero-Shot TTS via Direct Raw Waveform Modeling](https://arxiv.org/abs/2606.03455)
@@ -70,7 +70,7 @@ For the most up-to-date publication list, please visit my [Google Scholar](https
 [**Paper**](https://www.ijcai.org/proceedings/2024/0421.pdf) [**Code**](https://github.com/cwx-worst-one/EAT) [![](https://img.shields.io/github/stars/cwx-worst-one/EAT?style=social)](https://github.com/cwx-worst-one/EAT)
 
 - An audio self-supervised learning model achieving superior representational performance with extreme pre-training efficiency.
-- EAT have surpassed **1M** total model downloads on Hugging Face!
+- EAT has surpassed **1M** downloads on Hugging Face!
 
 
 </div>
