@@ -2,11 +2,11 @@
 
 ## 🎖 Honors and Awards
 
-- Rongchang Science and Technology Innovation Scholarship, 2024-2025
+- Rongchang Science and Technology Innovation Scholarship, 2024-2026
 
 <span class="anchor" id="educations"></span>
 
-## 📖 Educations
+## 📖 Education
 
 - *2025.09 - Present*, Ph.D. in Computer Science, [X-Lance Lab](https://x-lance.sjtu.edu.cn/), Shanghai Jiao Tong University, Shanghai.
 - *2021.09 - 2025.06*, B.Eng. in Computer Science (IEEE Pilot Class), Shanghai Jiao Tong University, Shanghai.
@@ -22,7 +22,7 @@
 
 <span class="anchor" id="competition"></span>
 
-## 🏆 Competition
+## 🏆 Competitions
 
 - [IEEE ICME 2024 Challenge Semi-supervised Acoustic Scene Classification under Domain Shift](https://ascchallenge.xshengyun.com/) - Ranked 2nd, Team Leader
 - [DCASE Challenge 2024 Task 6: Automated Audio Captioning](https://dcase.community/challenge2024/task-automated-audio-captioning-results) - Ranked 3rd, Team Leader
